@@ -8,7 +8,7 @@ diagrams for any language. The diagrams created can be in PNG format and aim to
 be high quality for publication online or in print. Kaya can also connect to the
 Aquascope project to automatically analyze Rust code and produce diagrams.
 
-Try it out online here: [kaya.shimmermathlabs.com](kaya.shimmermathlabs.com)
+Try it out online here: [kaya.shimmermathlabs.com](https://kaya.shimmermathlabs.com/)
 
 ## Kaya Format
 
